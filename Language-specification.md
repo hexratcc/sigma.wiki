@@ -3,6 +3,23 @@
 The sigma language separates individual types into the following key sections: 
 
 ### Integral data types
+Sigma defines several integral data types, each of them can be declared by either a decimal, hexadecimal, or a binary literal:
+```cs
+// decimal
+i32 a = 123;          // 123
+i32 b = -123;         // -123
+i32 c = 123_000_123;  // 123000123
+i32 d = -123_000_123; // -123000123
+
+// hexadecimal
+i32 e = 0x12;         // 18
+i32 f = 0xffff;       // 65535
+
+// binary
+i32 g = 0x011111;     // 31
+i32 h = 0x1;          // 1
+```
+
 #### Signed integers:
 Represent a signed integer of the specified bit-width. Once an overflow/underflow of a signed **literal** is detected, the value is rotated around. The following types are declared: 
 | Typename   | Min                    | Max                   |
