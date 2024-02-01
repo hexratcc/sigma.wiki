@@ -1,3 +1,4 @@
+> **Warning:** The following page contains an unfinished and incomplete language specification for the Sigma programming language.
 ## Data types
 The sigma language separates individual types into the following key sections: 
 
